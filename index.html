@@ -31,9 +31,14 @@
         <a class="hidden md:inline-flex items-center justify-center px-6 py-3 bg-primary-container text-on-primary-container font-label-caps text-label-caps font-semibold rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 hover:scale-[1.02] transform" href="#contact">
             HABLEMOS
         </a>
-        <button class="md:hidden text-on-surface hover:text-primary">
+        <button id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-on-surface hover:text-primary">
             <span class="material-symbols-outlined text-3xl">menu</span>
         </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden flex-col gap-2 px-margin-mobile pb-6">
+        <a class="font-label-caps text-label-caps font-semibold text-on-surface-variant hover:text-primary py-2" href="#">INICIO</a>
+        <a class="font-label-caps text-label-caps font-semibold text-on-surface-variant hover:text-primary py-2" href="#projects">PROYECTOS</a>
+        <a class="font-label-caps text-label-caps font-semibold text-on-surface-variant hover:text-primary py-2" href="#contact">CONTACTO</a>
     </div>
 </nav>
 
@@ -229,18 +234,19 @@
                 </div>
             </div>
             <div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/30">
-                <form class="space-y-6">
+                <form class="space-y-6" action="https://formsubmit.co/bea.i.c81@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portfolio"/>
                     <div>
                         <label class="block font-label-caps text-label-caps font-semibold text-on-surface-variant mb-2">NOMBRE</label>
-                        <input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant/50 focus:border-primary focus:ring-0 text-on-surface font-medium py-3 px-0 transition-colors" placeholder="Tu nombre" type="text"/>
+                        <input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant/50 focus:border-primary focus:ring-0 text-on-surface font-medium py-3 px-0 transition-colors" placeholder="Tu nombre" name="nombre" required type="text"/>
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps font-semibold text-on-surface-variant mb-2">CORREO ELECTRÓNICO</label>
-                        <input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant/50 focus:border-primary focus:ring-0 text-on-surface font-medium py-3 px-0 transition-colors" placeholder="tu@email.com" type="email"/>
+                        <input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant/50 focus:border-primary focus:ring-0 text-on-surface font-medium py-3 px-0 transition-colors" placeholder="tu@email.com" name="email" required type="email"/>
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps font-semibold text-on-surface-variant mb-2">MENSAJE</label>
-                        <textarea class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant/50 focus:border-primary focus:ring-0 text-on-surface font-medium py-3 px-0 transition-colors resize-none" placeholder="Cuéntame sobre tu proyecto..." rows="4"></textarea>
+                        <textarea class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant/50 focus:border-primary focus:ring-0 text-on-surface font-medium py-3 px-0 transition-colors resize-none" placeholder="Cuéntame sobre tu proyecto..." name="mensaje" required rows="4"></textarea>
                     </div>
                     <button class="w-full py-4 bg-primary-container text-on-primary-container font-label-caps text-label-caps font-semibold rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 hover:scale-[1.02] transform mt-4" type="submit">
                         ENVIAR MENSAJE
@@ -265,5 +271,25 @@
         © 2026 BEATRIZ IÑIGUEZ CASCALES. TODOS LOS DERECHOS RESERVADOS.
     </p>
 </footer>
+<script>
+  const boton = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+
+  // Abre o cierra el menú al pulsar el botón
+  boton.addEventListener('click', () => {
+    const oculto = menu.classList.toggle('hidden');
+    menu.classList.toggle('flex', !oculto);
+    boton.setAttribute('aria-expanded', !oculto);
+  });
+
+  // Cierra el menú al elegir un enlace
+  menu.querySelectorAll('a').forEach((enlace) => {
+    enlace.addEventListener('click', () => {
+      menu.classList.add('hidden');
+      menu.classList.remove('flex');
+      boton.setAttribute('aria-expanded', false);
+    });
+  });
+</script>
 </body>
 </html>
