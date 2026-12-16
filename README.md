@@ -5,8 +5,7 @@
 ## 🚀 Demo en Vivo
 
 Puedes ver el portafolio desplegado en:
-👉 **PEGA_AQUÍ_TU_DIRECCIÓN_DE_VERCEL**
-
+👉 https://beatriz484.github.io/portafolio/
 ---
 
 ## 💼 Proyectos
@@ -14,6 +13,7 @@ Puedes ver el portafolio desplegado en:
 - **VolumeLab** (Full Stack): planificación y seguimiento de entrenamientos. [Ver proyecto](https://volumelab-frontend-xi.vercel.app/)
 - **La Inmobiliaria** (React): gestión y publicación de propiedades. [Ver proyecto](https://grupo3-la-inmobiliaria.vercel.app/)
 - **Valhalla del Chatarrero** (React): tienda online temática. [Ver proyecto](https://valhalla-del-chatarrero.vercel.app/)
+- **Manu's Restaurant** (Python, FastAPI, PostgreSQL): API REST para gestionar restaurantes. [Ver código](https://github.com/Beatriz484/Manu-sRestaurant)
 
 ---
 
