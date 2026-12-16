@@ -4,8 +4,16 @@
 
 ## 🚀 Demo en Vivo
 
-Puedes ver la aplicación desplegada en:
-👉 [https://beatriz484.github.io/](https://beatriz484.github.io/portfolio/) *(o la URL de tu despliegue)*
+Puedes ver el portafolio desplegado en:
+👉 **PEGA_AQUÍ_TU_DIRECCIÓN_DE_VERCEL**
+
+---
+
+## 💼 Proyectos
+
+- **VolumeLab** (Full Stack): planificación y seguimiento de entrenamientos. [Ver proyecto](https://volumelab-frontend-xi.vercel.app/)
+- **La Inmobiliaria** (React): gestión y publicación de propiedades. [Ver proyecto](https://grupo3-la-inmobiliaria.vercel.app/)
+- **Valhalla del Chatarrero** (React): tienda online temática. [Ver proyecto](https://valhalla-del-chatarrero.vercel.app/)
 
 ---
 
@@ -27,3 +35,15 @@ Puedes ver la aplicación desplegada en:
 ├── output.css             # CSS procesado generado por Tailwind
 ├── tailwind.config.js     # Configuración de temas y estilos de Tailwind
 └── package.json           # Dependencias y scripts de construcción
+```
+
+---
+
+## ⚙️ Cómo ejecutarlo en local
+
+```bash
+npm install
+npm run build
+```
+
+Después abre `index.html` en el navegador.
