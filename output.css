@@ -868,6 +868,11 @@ video {
      object-fit: cover;
 }
 
+.object-\[35\%_center\] {
+  -o-object-position: 35% center;
+     object-position: 35% center;
+}
+
 .p-4 {
   padding: 1rem;
 }
